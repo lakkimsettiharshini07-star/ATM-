@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Login Section -->
+    <div id="loginPage">
+        <h1>ATM Login</h1>
+
+        <input type="password" id="pin" placeholder="Enter PIN">
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+    </div>
+
+    <!-- ATM Menu -->
+    <div id="atmPage" style="display:none;">
+
+        <h1>🏧 ATM Menu</h1>
+
+        <button onclick="atmOperation(1)">Check Balance</button>
+
+        <input type="number" id="amount" placeholder="Enter Amount">
+
+        <button onclick="atmOperation(2)">Deposit</button>
+
+        <button onclick="atmOperation(3)">Withdraw</button>
+
+        <button onclick="atmOperation(4)">Exit</button>
+
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
